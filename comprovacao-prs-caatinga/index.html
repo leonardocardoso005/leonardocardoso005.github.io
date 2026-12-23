@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Comprovação de experiência · PRS Caatinga</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg:#1c1917; --bg-card:#231f1c; --border:#2e2a27; --text:#b8afa6; --text-dim:#7d7167;
+  --accent:#d4913a; --heading:#f0ebe4; --tag-bg:#2e2a27; --tag-text:#d4913a;
+}
+body { background:var(--bg); color:var(--text); font-family:Georgia,"Times New Roman",serif; font-size:16px; line-height:1.75; }
+nav { background:#161412; border-bottom:1px solid var(--border); padding:0 2rem; display:flex; align-items:center; gap:2rem; height:52px; position:sticky; top:0; z-index:10; overflow-x:auto; }
+nav .site-name { font-family:"Helvetica Neue",Arial,sans-serif; font-size:.88rem; font-weight:600; color:var(--heading); text-decoration:none; margin-right:auto; white-space:nowrap; }
+nav a { font-family:"Helvetica Neue",Arial,sans-serif; font-size:.82rem; color:var(--text-dim); text-decoration:none; letter-spacing:.04em; transition:color .15s; white-space:nowrap; }
+nav a:hover { color:var(--accent); }
+.page { max-width:960px; margin:0 auto; padding:2.5rem 1.5rem 6rem; }
+.hero { background:var(--bg-card); border:1px solid var(--border); border-radius:8px; padding:2rem; margin-bottom:2.5rem; }
+.hero h1 { font-size:1.6rem; font-weight:normal; color:var(--heading); margin-bottom:.2rem; }
+.hero .role { font-family:"Helvetica Neue",Arial,sans-serif; font-size:.84rem; color:var(--text-dim); margin-bottom:1.2rem; }
+.hero p { margin-bottom:.8rem; font-size:.97rem; }
+section { margin-bottom:3rem; }
+h2 { font-family:"Helvetica Neue",Arial,sans-serif; font-size:.72rem; letter-spacing:.13em; text-transform:uppercase; color:var(--text-dim); border-bottom:1px solid var(--border); padding-bottom:.4rem; margin-bottom:1.2rem; }
+h3 { color:var(--heading); font-weight:normal; font-size:1.15rem; margin:1.6rem 0 .6rem; }
+p { margin-bottom:.9rem; }
+b, strong { color:var(--heading); font-weight:normal; }
+a { color:var(--accent); }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:.8rem; margin:1.2rem 0 .4rem; }
+.kpi { background:var(--bg-card); border:1px solid var(--border); border-radius:6px; padding:1rem 1.1rem; }
+.kpi .v { color:var(--heading); font-size:1.7rem; line-height:1.2; }
+.kpi .l { font-family:"Helvetica Neue",Arial,sans-serif; font-size:.78rem; color:var(--text-dim); line-height:1.45; margin-top:.3rem; }
+.card { background:var(--bg-card); border:1px solid var(--border); border-radius:6px; padding:1.2rem 1.3rem; margin:1rem 0; }
+.callout { border-left:3px solid var(--accent); }
+.note, .src { font-family:"Helvetica Neue",Arial,sans-serif; font-size:.78rem; color:var(--text-dim); line-height:1.55; }
+.src { margin-top:.5rem; }
+table { width:100%; border-collapse:collapse; font-family:"Helvetica Neue",Arial,sans-serif; font-size:.84rem; }
+th { text-align:left; font-weight:500; color:var(--text-dim); font-size:.74rem; letter-spacing:.04em; border-bottom:1px solid var(--border); padding:.45rem .5rem; vertical-align:bottom; }
+td { border-bottom:1px solid var(--border); padding:.45rem .5rem; }
+td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.rng { display:block; font-size:.7rem; color:var(--text-dim); }
+.tw { overflow-x:auto; }
+.bar-row { display:grid; grid-template-columns:150px 1fr 70px; align-items:center; gap:.7rem; font-family:"Helvetica Neue",Arial,sans-serif; font-size:.82rem; padding:.18rem 0; }
+.bt { height:16px; }
+.bf { display:block; height:100%; background:#5a4a3c; border-radius:0 4px 4px 0; }
+.bar-row.hl .bf { background:var(--accent); }
+.bar-row:hover .bf { filter:brightness(1.2); }
+.bv { text-align:right; font-variant-numeric:tabular-nums; color:var(--heading); }
+.map { width:100%; height:auto; display:block; background:#191614; border-radius:6px; }
+.map path { stroke:#1c1917; stroke-width:1; }
+.map path:hover { stroke:var(--heading); stroke-width:2; }
+.map text { font-family:"Helvetica Neue",Arial,sans-serif; font-size:11px; fill:#f0ebe4; paint-order:stroke; stroke:#1c1917; stroke-width:3px; pointer-events:none; text-anchor:middle; }
+.legend { display:flex; flex-wrap:wrap; gap:.3rem 1rem; font-family:"Helvetica Neue",Arial,sans-serif; font-size:.74rem; color:var(--text-dim); margin:.6rem 0; align-items:center; }
+.legend i { display:inline-block; width:14px; height:10px; border-radius:2px; margin-right:.35rem; vertical-align:middle; }
+#tip { position:fixed; pointer-events:none; background:#0f0d0c; color:var(--heading); border:1px solid var(--border); border-radius:4px; padding:.45rem .6rem; font-family:"Helvetica Neue",Arial,sans-serif; font-size:.78rem; line-height:1.4; max-width:300px; display:none; z-index:20; }
+ul { margin:0 0 .9rem 1.2rem; } li { margin-bottom:.35rem; }
+footer { border-top:1px solid var(--border); padding-top:1rem; font-family:"Helvetica Neue",Arial,sans-serif; font-size:.78rem; color:var(--text-dim); }
+@media (max-width:620px) { nav { gap:1rem; padding:0 1rem; } .page { padding:1.5rem 1rem 4rem; } .bar-row { grid-template-columns:110px 1fr 56px; } .hero { padding:1.3rem; } }
+
+figure { margin:1rem 0; }
+figure img { display:block; width:100%; height:auto; background:#fff; border:1px solid var(--border); border-radius:6px; }
+figure.narrow img { max-width:720px; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="site-name">Leonardo C. B. Cardoso</a>
+  <a href="#declaracao">Declaração</a>
+  <a href="#dou">Diário Oficial</a>
+  <a href="#contrato">Contrato</a>
+  <a href="#equipe">Equipe</a>
+  <a href="#questionario">Questionário</a>
+</nav>
+<div class="page">
+
+<div class="hero">
+<h1>Comprovação de experiência: PRS Caatinga</h1>
+<div class="role">Leonardo Chaves Borges Cardoso · Analista de Dados (E-6)</div>
+<p>Estudo de Avaliação de Impacto do Projeto Agricultura de Baixo Carbono na Caatinga. Contrato nº 022/2025 (BID nº BR-T1410-P002), processo UFV nº 23114.901535/2025-84, documento SEI nº 1572554.</p>
+<p class="note">Esta página reúne apenas os trechos necessários à comprovação. O contrato completo não está aqui porque o próprio BID foi o contratante e para manter o sigilo dos CPFs dos demais participantes. Os nomes dos outros membros da equipe foram cobertos.</p>
+</div>
+
+<section id="declaracao">
+<h2>1. Declaração do coordenador do projeto</h2>
+<p>Declaração do Prof. Marcelo José Braga sobre as atividades de gestão de dados no projeto: em fase de assinatura.</p>
+</section>
+
+<section id="dou">
+<h2>2. Extrato do contrato no Diário Oficial da União</h2>
+<p>DOU de 28/02/2025, Seção 3, nº 42, p. 76. <a href="https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=28/02/2025&amp;jornal=530&amp;pagina=76">Abrir a página no site da Imprensa Nacional</a>.</p>
+<figure class="narrow"><img src="dou.png" alt="Extrato do Contrato nº 22/2025 entre a UFV e o BID, publicado no DOU de 28/02/2025"></figure>
+</section>
+
+<section id="contrato">
+<h2>3. Primeira página do contrato</h2>
+<figure class="narrow"><img src="contrato-p1.png" alt="Primeira página do Contrato BID nº BR-T1410-P002"></figure>
+</section>
+
+<section id="equipe">
+<h2>4. Equipe no Anexo B do contrato</h2>
+<p>Formulário Técnico 7 (Pessoal), linha E-6: Leonardo Chaves Borges Cardoso, Analista de Dados, 7 meses.</p>
+<figure><img src="equipe.png" alt="Formulário Técnico 7: Leonardo Chaves Borges Cardoso consta como E-6, Analista de Dados"></figure>
+</section>
+
+<section id="questionario">
+<h2>5. Questionário no KoboToolbox</h2>
+<p>14 módulos, mais de 500 perguntas e 13 grupos repetidos. A amostra final tem 696 questionários.</p>
+<div class="tw"><table><thead><tr><th class="num" style="width:5rem">Módulo</th><th>Título</th></tr></thead><tbody><tr><td class="num">0</td><td>Informações básicas</td></tr><tr><td class="num">1</td><td>Informações de demografia domiciliar, habitação e acesso à localidade</td></tr><tr><td class="num">2</td><td>Terras e parcelas</td></tr><tr><td class="num">3</td><td>Ativos</td></tr><tr><td class="num">4</td><td>Piscicultura e pesca</td></tr><tr><td class="num">5</td><td>Atividades extrativistas florestais</td></tr><tr><td class="num">6</td><td>Apicultura</td></tr><tr><td class="num">7</td><td>Produção agrícola</td></tr><tr><td class="num">8</td><td>Produção animal</td></tr><tr><td class="num">9</td><td>Assistência técnica</td></tr><tr><td class="num">10</td><td>Atividade econômica dos membros do domicílio</td></tr><tr><td class="num">11</td><td>Apoio ao produtor</td></tr><tr><td class="num">12</td><td>Questões somente para os tratados</td></tr><tr><td class="num">13</td><td>Registro fotográfico</td></tr></tbody></table></div>
+<h3>Trecho do dicionário de dados: início do Módulo 7</h3>
+<div class="tw"><table><thead><tr><th>Pergunta</th><th>Código</th></tr></thead><tbody><tr><td>Produção de culturas temporárias entre janeiro e dezembro de 2024</td><td>q_7_0_1</td></tr><tr><td>Cultura temporária cultivada</td><td>q_7_1_1</td></tr><tr><td>Se outra cultura, qual?</td><td>q_7_1_2</td></tr><tr><td>Área destinada à produção</td><td>q_7_1_3</td></tr><tr><td>Unidade de área</td><td>q_7_1_4</td></tr><tr><td>Se outra unidade de área, qual?</td><td>q_7_1_5</td></tr><tr><td>Número de safras obtidas por ano</td><td>q_7_1_6</td></tr><tr><td>Tecnologia utilizada no plantio</td><td>q_7_1_7</td></tr><tr><td>Se outra tecnologia, qual?</td><td>q_7_1_8</td></tr><tr><td>Houve produção integrada de alguma cultura?</td><td>q_7_1_9</td></tr><tr><td>Se sim, qual(is)?</td><td>q_7_1_10</td></tr><tr><td>Área destinada ao sistema integrado</td><td>q_7_1_11</td></tr><tr><td>Unidade de área</td><td>q_7_1_12</td></tr><tr><td>Se outra origem, qual?</td><td>q_7_1_13_8</td></tr><tr><td>Valor gasto entre janeiro e dezembro de 2024 com sementes</td><td>q_7_1_21</td></tr></tbody></table></div>
+</section>
+
+<footer>Nenhum CPF, resposta ou dado pessoal dos entrevistados aparece nesta página.</footer>
+</div>
+</body>
+</html>
